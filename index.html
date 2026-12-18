@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#172b24" />
+  <meta name="description" content="VoxelCraft — explore, build, and survive in a living voxel world." />
+  <title>VoxelCraft — Survival</title>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="hud">
+    <div class="topbar"><div class="brand">VOXEL<span>CRAFT</span></div><div id="world-info">SURVIVAL WORLD · DAY 1</div><div id="coords">X 0 · Y 0 · Z 0</div></div>
+    <div id="crosshair"><i></i><b></b></div>
+    <div id="status"><span>♥ ♥ ♥ ♥ ♥</span><small id="status-text">READY</small></div>
+    <div id="hotbar"></div>
+    <div id="hint">WASD MOVE <span>·</span> SPACE JUMP <span>·</span> CLICK MINE <span>·</span> RIGHT CLICK PLACE <span>·</span> ESC PAUSE</div>
+  </div>
+  <section id="start-screen" class="screen">
+    <div class="panel">
+      <div class="eyebrow">A WORLD OF YOUR OWN</div>
+      <h1>VOXEL<span>CRAFT</span></h1>
+      <p>Explore a living world. Gather resources. Build anything.</p>
+      <button id="play">ENTER WORLD</button>
+      <div class="controls"><span>WASD <small>MOVE</small></span><span>SPACE <small>JUMP</small></span><span>CLICK <small>MINE</small></span><span>RIGHT CLICK <small>PLACE</small></span></div>
+    </div>
+  </section>
+  <div id="toast"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
